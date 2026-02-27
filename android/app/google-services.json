@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "361206710095",
+    "project_id": "messaging-6cb0d",
+    "storage_bucket": "messaging-6cb0d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:361206710095:android:332d6ec475afb91236cf3a",
+        "android_client_info": {
+          "package_name": "com.messagingapp.messaging_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB15b0OdBBZJqBzIMMD263ZWMcmev9Nsa8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
